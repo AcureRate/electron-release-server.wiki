@@ -24,10 +24,6 @@ Some general description of how the release server is working behind the scenes:
 
 There are 4 groups of files/code in the ORS
 
-1. x
-1. y
-1. z
-
 1. api/controllers - responsible for the logic of the "CRUD" operations (creating, destroying, downloading, uploading, etc.)
 2. api/models - responsible for the structure/properties of each object (e.g. what are the properties of an "asset"?)
 3. api/services - generic functions to assist in the logic of a specific object (e.g. VersionServices provides version-compare and normalize functions)
@@ -35,11 +31,11 @@ There are 4 groups of files/code in the ORS
 5. assets/js/admin - contains .pug files for UI
 6. assets/js/data - contains that data handlers and services for the .pug files
 7. config/config.js - all configuration details:
-- appUrl - the base url for the ORS
-- Admin user/password (UI)
-- connections, sessions, ssl, port
-- files - where the deployables reside on the File System
-- 
+> - appUrl - the base url for the ORS
+> - Admin user/password (UI)
+> - connections, sessions, ssl, port
+> - files - where the deployables reside on the File System
+ 
 8. config/routes.js - the definitions of the endpoints
 
 
