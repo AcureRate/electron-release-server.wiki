@@ -30,15 +30,15 @@ There are 4 groups of files/code in the ORS
 > * api/services - generic functions to assist in the logic of a specific object (e.g. VersionServices provides version-compare and normalize functions)
 > * api/responses - main possible responses for the HTTP calls (e.g. ok, badRequest, notFound, forbidden, serverError etc.)
 2. assets
- assets/js/admin - contains .pug files for UI
-6. assets/js/data - contains that data handlers and services for the .pug files
-7. config/config.js - all configuration details:
-> - appUrl - the base url for the ORS
-> - Admin user/password (UI)
-> - connections, sessions, ssl, port
-> - files - where the deployables reside on the File System
- 
-8. config/routes.js - the definitions of the endpoints
+assets/js/admin - contains .pug files for UI
+assets/js/data - contains that data handlers and services for the .pug files
+3. config
+> * config/config.js - all configuration details:
+> * > - appUrl - the base url for the ORS
+> * > - Admin user/password (UI)
+> * > - connections, sessions, ssl, port
+> * > - files - where the deployables reside on the File System
+> * config/routes.js - the definitions of the endpoints
 
 
 
