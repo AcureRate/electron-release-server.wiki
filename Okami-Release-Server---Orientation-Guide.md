@@ -11,7 +11,7 @@ One of them is the addition of "Flows" (Okami scraping scripts) as assets (on to
 The ORS works with Sails which allows abstraction over multiple stores. In our deployment, we use Mongo DB as our store.
 There are 4 collections we use:
 
-1. asset - holds the various assets - for each there's a name, hash, filetype, fd, size, version, platform, download_count, asset_version
+1. asset: - holds the various assets - for each there's a name, hash, filetype, fd, size, version, platform, download_count, asset_version
 platform can be "windows_32", "windows_64" or "flows"
 
 2. channel
@@ -24,11 +24,13 @@ Some general description of how the release server is working behind the scenes:
 
 There are 4 groups of files/code in the ORS
 
-1. api/controllers - responsible for the logic of the "CRUD" operations (creating, destroying, downloading, uploading, etc.)
-2. api/models - responsible for the structure/properties of each object (e.g. what are the properties of an "asset"?)
-3. api/services - generic functions to assist in the logic of a specific object (e.g. VersionServices provides version-compare and normalize functions)
-4. api/responses - main possible responses for the HTTP calls (e.g. ok, badRequest, notFound, forbidden, serverError etc.)
-5. assets/js/admin - contains .pug files for UI
+1. api
+> * api/controllers - responsible for the logic of the "CRUD" operations (creating, destroying, downloading, uploading, etc.)
+> * api/models - responsible for the structure/properties of each object (e.g. what are the properties of an "asset"?)
+> * api/services - generic functions to assist in the logic of a specific object (e.g. VersionServices provides version-compare and normalize functions)
+> * api/responses - main possible responses for the HTTP calls (e.g. ok, badRequest, notFound, forbidden, serverError etc.)
+2. assets
+ assets/js/admin - contains .pug files for UI
 6. assets/js/data - contains that data handlers and services for the .pug files
 7. config/config.js - all configuration details:
 > - appUrl - the base url for the ORS
