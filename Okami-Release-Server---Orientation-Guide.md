@@ -22,7 +22,7 @@ platform can be "windows_32", "windows_64" or "flows"
 
 Some general description of how the release server is working behind the scenes:
 
-There are 4 groups of files/code in the ORS
+There are 3 groups of files/code that are in the heart of the ORS (there are many more files, but these are where most of the "action" occurs)
 
 1. api
 > * api/controllers - responsible for the logic of the "CRUD" operations (creating, destroying, downloading, uploading, etc.)
@@ -30,15 +30,16 @@ There are 4 groups of files/code in the ORS
 > * api/services - generic functions to assist in the logic of a specific object (e.g. VersionServices provides version-compare and normalize functions)
 > * api/responses - main possible responses for the HTTP calls (e.g. ok, badRequest, notFound, forbidden, serverError etc.)
 2. assets
-assets/js/admin - contains .pug files for UI
-assets/js/data - contains that data handlers and services for the .pug files
+> * assets/js/admin - contains .pug files for UI
+> * assets/js/data - contains that data handlers and services for the .pug files
 3. config
-> * config/config.js - all configuration details:
-> * > - appUrl - the base url for the ORS
-> * > - Admin user/password (UI)
-> * > - connections, sessions, ssl, port
-> * > - files - where the deployables reside on the File System
 > * config/routes.js - the definitions of the endpoints
+> * config/config.js - all configuration details:
+> * appUrl - the base url for the ORS
+> * Admin user/password (UI)
+> * connections, sessions, ssl, port
+> * files - where the deployables reside on the File System
+
 
 
 
